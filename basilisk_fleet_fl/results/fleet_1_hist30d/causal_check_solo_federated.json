@@ -1,0 +1,127 @@
+{
+ "passed": true,
+ "arm": "solo",
+ "selection": "federated",
+ "detail": {
+  "SAT_1": {
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0.3,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k3",
+    "tele": null,
+    "mask": 30,
+    "smask": 10,
+    "ceil": "own",
+    "latch": 0
+   },
+   "cuts": [
+    {
+     "cut": 158112,
+     "alarm_rows": 1214,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    },
+    {
+     "cut": 316224,
+     "alarm_rows": 72623,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    },
+    {
+     "cut": 447984,
+     "alarm_rows": 73667,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    }
+   ]
+  },
+  "SAT_2": {
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0.3,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k3",
+    "tele": null,
+    "mask": 30,
+    "smask": 10,
+    "ceil": "own",
+    "latch": 0
+   },
+   "cuts": [
+    {
+     "cut": 158112,
+     "alarm_rows": 12707,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 11
+    },
+    {
+     "cut": 316224,
+     "alarm_rows": 40554,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    },
+    {
+     "cut": 447984,
+     "alarm_rows": 40651,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    }
+   ]
+  },
+  "SAT_3": {
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0.3,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k3",
+    "tele": null,
+    "mask": 30,
+    "smask": 10,
+    "ceil": "own",
+    "latch": 0
+   },
+   "cuts": [
+    {
+     "cut": 158112,
+     "alarm_rows": 825,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    },
+    {
+     "cut": 316224,
+     "alarm_rows": 932,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    },
+    {
+     "cut": 447984,
+     "alarm_rows": 1572,
+     "diff_before_limit": 0,
+     "diff_in_last_70": 0
+    }
+   ]
+  }
+ }
+}

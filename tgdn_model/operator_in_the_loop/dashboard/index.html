@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M1 Anomaly Console</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">
+    <span class="dot" aria-hidden="true"></span>
+    <div>
+      <div class="title">Ground Station · Spacecraft M1 · Anomaly Console</div>
+      <div class="sub">ESA-ADB Mission 1, lightweight channels 41–46 · forecaster + detector stack · operator in the loop</div>
+    </div>
+  </div>
+  <div class="clock">
+    <div class="lbl">Mission time (UTC)</div>
+    <div id="clock" class="val tnum">—</div>
+  </div>
+  <div class="chip" id="modelChip" title="Model currently deployed">model v0</div>
+  <label class="sel">Run
+    <select id="runSel"></select>
+  </label>
+  <nav class="tabs" role="tablist">
+    <button role="tab" class="tab on" data-tab="console">Console</button>
+    <button role="tab" class="tab" data-tab="results">Results</button>
+  </nav>
+  <button id="themeBtn" class="ghost" title="Light / dark">◐</button>
+</header>
+
+<section id="console" class="page">
+  <div class="controls">
+    <button id="playBtn" class="primary" title="Play / pause (space)">▶ Play</button>
+    <div class="speeds" role="group" aria-label="Playback speed">
+      <button data-speed="3600">1 h/s</button>
+      <button data-speed="21600">6 h/s</button>
+      <button data-speed="86400" class="on">1 day/s</button>
+      <button data-speed="604800">1 wk/s</button>
+      <button data-speed="2592000">1 mo/s</button>
+    </div>
+    <button id="nextAlarm" class="ghost" title="Jump to the next alarm (n)">Next alarm ⏭</button>
+    <button id="nextUpd" class="ghost" title="Jump to the next retraining (r)">Next retrain ⏭</button>
+    <label class="sel">Window
+      <select id="winSel">
+        <option value="21600">6 h</option><option value="86400">1 day</option>
+        <option value="172800" selected>2 days</option><option value="604800">1 week</option>
+        <option value="2592000">30 days</option>
+      </select>
+    </label>
+    <label class="chk"><input type="checkbox" id="gtChk" checked> show ESA labels</label>
+  </div>
+  <div class="timeline-wrap">
+    <canvas id="timeline" height="54" aria-label="Deployment timeline 2007–2014"></canvas>
+  </div>
+
+  <div class="grid">
+    <div class="card telem">
+      <div class="card-h"><span>Telemetry · channels 41–46</span>
+        <span class="legend-inline">
+          <span class="sw sw-alarm"></span>alarm
+          <span class="sw sw-review"></span>under review
+          <span class="sw sw-fa"></span>false alarm
+          <span class="sw sw-gt"></span>ESA label
+          <span class="sw sw-tc"></span>telecommand
+        </span>
+      </div>
+      <div id="strips"></div>
+    </div>
+
+    <div class="side">
+      <div class="kpis" id="kpis"></div>
+      <div class="card queue">
+        <div class="card-h"><span>Alarm queue</span><span id="queueCount" class="muted"></span></div>
+        <div id="queue" class="list"></div>
+      </div>
+    </div>
+
+    <div class="card learn">
+      <div class="card-h"><span>Learning from the operator: cumulative event-wise F0.5</span>
+        <span class="legend-inline"><span class="ln ln-on"></span><span id="lgOn">updated model</span>
+          <span class="ln ln-fr"></span>frozen model <span class="ln ln-ref"></span>ESA best published</span></div>
+      <div class="chart-wrap"><svg id="f05" role="img" aria-label="Cumulative F0.5 over the deployment"></svg>
+        <div id="f05tip" class="tip" hidden></div></div>
+    </div>
+
+    <div class="card updates">
+      <div class="card-h"><span>Retraining log</span><span class="muted">past-only, every month</span></div>
+      <div id="updList" class="list"></div>
+    </div>
+
+    <div class="card tcs">
+      <div class="card-h"><span>Telecommands</span><span class="muted">priority ≥ 2</span></div>
+      <div id="tcList" class="list"></div>
+    </div>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+</section>
+
+<section id="results" class="page" hidden>
+  <div class="card">
+    <div class="card-h"><span>Test period 2007–2014: frozen model vs operator-in-the-loop fine-tuning</span></div>
+    <div id="resTable"></div>
+    <p class="note">All runs use the same detector setting (chosen on the training-period folds, never on the test
+      years). An update at the end of a month uses only data up to that moment; operator feedback only
+      removes confirmed anomalies from the training loss. Scores: ESA-ADB metrics on the full test period.</p>
+  </div>
+  <div class="card">
+    <div class="card-h"><span>Event-wise F0.5 per year</span><span class="legend-inline" id="yearLegend"></span></div>
+    <div class="chart-wrap"><svg id="years" role="img" aria-label="F0.5 per year"></svg><div id="yeartip" class="tip" hidden></div></div>
+    <div id="yearTable"></div>
+  </div>
+</section>
+<script src="app.js"></script>
+</body>
+</html>

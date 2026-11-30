@@ -1,0 +1,118 @@
+[    0.3 min] inputs SAT_3: rows 786,240 (train 259,200, fit < 129,600), 11 channels, 13 commands
+[    0.4 min] inputs SAT_1: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    0.4 min] inputs SAT_2: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    0.0 min] inputs SAT_2: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    0.0 min] inputs SAT_1: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    0.0 min] inputs SAT_3: rows 786,240 (train 259,200, fit < 129,600), 11 channels, 13 commands
+[    3.4 min] solo SAT_3 ep1: train=0.24326 val=0.07667
+[    3.4 min] solo SAT_2 ep1: train=0.23730 val=0.07971
+[    3.5 min] solo SAT_1 ep1: train=0.16325 val=0.09958
+[    6.8 min] solo SAT_3 ep2: train=0.08778 val=0.06237
+[    6.8 min] solo SAT_2 ep2: train=0.08758 val=0.06260
+[    6.8 min] solo SAT_1 ep2: train=0.04481 val=0.08770
+[   10.1 min] solo SAT_3 ep3: train=0.06965 val=0.05701
+[   10.2 min] solo SAT_1 ep3: train=0.03682 val=0.07545
+[   10.2 min] solo SAT_2 ep3: train=0.06896 val=0.05396
+[   13.5 min] solo SAT_3 ep4: train=0.06473 val=0.05286
+[   13.5 min] solo SAT_1 ep4: train=0.03915 val=0.07061
+[   13.6 min] solo SAT_2 ep4: train=0.05913 val=0.05050
+[   16.8 min] solo SAT_3 ep5: train=0.05887 val=0.04993
+[   16.9 min] solo SAT_1 ep5: train=0.03122 val=0.06170
+[   17.1 min] solo SAT_2 ep5: train=0.05861 val=0.04914
+[   20.1 min] solo SAT_3 ep6: train=0.05248 val=0.05246
+[   20.3 min] solo SAT_1 ep6: train=0.02768 val=0.06246
+[   20.5 min] solo SAT_2 ep6: train=0.05238 val=0.04724
+[   23.5 min] solo SAT_3 ep7: train=0.04507 val=0.05059
+[   23.7 min] solo SAT_1 ep7: train=0.02865 val=0.06357
+[   23.8 min] solo SAT_2 ep7: train=0.04940 val=0.04582
+[   26.9 min] solo SAT_3 ep8: train=0.04211 val=0.05072
+[   27.1 min] solo SAT_1 ep8: train=0.02393 val=0.06164
+[   27.2 min] solo SAT_2 ep8: train=0.04060 val=0.04838
+[   30.3 min] solo SAT_3 ep9: train=0.03814 val=0.05163
+[   30.3 min] solo SAT_3: 9 epochs, best val 0.0499, 30 min
+[   30.4 min] solo SAT_1 ep9: train=0.02166 val=0.06073
+[   30.5 min] solo SAT_2 ep9: train=0.03786 val=0.04671
+[   32.6 min] solo SAT_1 ep10: train=0.02418 val=0.06166
+[   32.7 min] solo SAT_2 ep10: train=0.03453 val=0.04537
+[   34.9 min] solo SAT_1 ep11: train=0.02286 val=0.06085
+[   35.0 min] solo SAT_2 ep11: train=0.03412 val=0.04668
+[   37.2 min] solo SAT_1 ep12: train=0.01978 val=0.06203
+[   37.2 min] solo SAT_1: 12 epochs, best val 0.0607, 37 min
+[   37.2 min] solo SAT_2 ep12: train=0.03256 val=0.04864
+[   37.2 min] solo SAT_2: 12 epochs, best val 0.0454, 37 min
+[   41.1 min] fed round 1: leader SAT_1, mean val 0.3933 SAT_1=0.4011 SAT_2=0.3667 SAT_3=0.4122 (206s)
+[   44.5 min] fed round 2: leader SAT_2, mean val 0.1214 SAT_1=0.1169 SAT_2=0.1187 SAT_3=0.1285 (202s)
+[   47.9 min] fed round 3: leader SAT_3, mean val 0.0964 SAT_1=0.0985 SAT_2=0.0907 SAT_3=0.1001 (203s)
+[   51.3 min] fed round 4: leader SAT_1, mean val 0.0856 SAT_1=0.0900 SAT_2=0.0800 SAT_3=0.0867 (202s)
+[   54.6 min] fed round 5: leader SAT_2, mean val 0.0860 SAT_1=0.0935 SAT_2=0.0755 SAT_3=0.0889 (203s)
+[   58.0 min] fed round 6: leader SAT_3, mean val 0.0761 SAT_1=0.0804 SAT_2=0.0725 SAT_3=0.0754 (203s)
+[   61.4 min] fed round 7: leader SAT_1, mean val 0.0700 SAT_1=0.0760 SAT_2=0.0655 SAT_3=0.0685 (202s)
+[   64.7 min] fed round 8: leader SAT_2, mean val 0.0700 SAT_1=0.0726 SAT_2=0.0687 SAT_3=0.0688 (202s)
+[   68.1 min] fed round 9: leader SAT_3, mean val 0.0671 SAT_1=0.0687 SAT_2=0.0673 SAT_3=0.0651 (203s)
+[   71.5 min] fed round 10: leader SAT_1, mean val 0.0636 SAT_1=0.0643 SAT_2=0.0639 SAT_3=0.0625 (203s)
+[   74.9 min] fed round 11: leader SAT_2, mean val 0.0641 SAT_1=0.0648 SAT_2=0.0673 SAT_3=0.0604 (202s)
+[   78.2 min] fed round 12: leader SAT_3, mean val 0.0631 SAT_1=0.0611 SAT_2=0.0697 SAT_3=0.0585 (202s)
+[   81.6 min] fed round 13: leader SAT_1, mean val 0.0617 SAT_1=0.0603 SAT_2=0.0683 SAT_3=0.0564 (202s)
+[   85.0 min] fed round 14: leader SAT_2, mean val 0.0662 SAT_1=0.0632 SAT_2=0.0715 SAT_3=0.0640 (202s)
+[   88.3 min] fed round 15: leader SAT_3, mean val 0.0611 SAT_1=0.0597 SAT_2=0.0672 SAT_3=0.0563 (201s)
+[   91.7 min] fed round 16: leader SAT_1, mean val 0.0598 SAT_1=0.0574 SAT_2=0.0660 SAT_3=0.0558 (202s)
+[   95.1 min] fed round 17: leader SAT_2, mean val 0.0585 SAT_1=0.0563 SAT_2=0.0657 SAT_3=0.0534 (202s)
+[   98.4 min] fed round 18: leader SAT_3, mean val 0.0575 SAT_1=0.0535 SAT_2=0.0656 SAT_3=0.0534 (202s)
+[  101.8 min] fed round 19: leader SAT_1, mean val 0.0566 SAT_1=0.0537 SAT_2=0.0642 SAT_3=0.0519 (203s)
+[  105.2 min] fed round 20: leader SAT_2, mean val 0.0572 SAT_1=0.0535 SAT_2=0.0636 SAT_3=0.0547 (202s)
+[  108.5 min] fed round 21: leader SAT_3, mean val 0.0571 SAT_1=0.0523 SAT_2=0.0652 SAT_3=0.0537 (201s)
+[  111.9 min] fed round 22: leader SAT_1, mean val 0.0577 SAT_1=0.0515 SAT_2=0.0654 SAT_3=0.0564 (202s)
+[  115.3 min] fed round 23: leader SAT_2, mean val 0.0572 SAT_1=0.0523 SAT_2=0.0631 SAT_3=0.0563 (202s)
+[    0.0 min] inputs SAT_3: rows 786,240 (train 259,200, fit < 129,600), 11 channels, 13 commands
+[    0.0 min] inputs SAT_1: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    0.0 min] inputs SAT_2: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    2.9 min] pers SAT_2: val 0.0642 -> 0.0424
+[    2.9 min] pers SAT_1: val 0.0537 -> 0.0420
+[    2.9 min] pers SAT_3: val 0.0519 -> 0.0412
+[    5.7 min] solo_ft SAT_2: val 0.0454 -> 0.0450
+[    5.7 min] solo_ft SAT_3: val 0.0499 -> 0.0483
+[    5.7 min] solo_ft SAT_1: val 0.0607 -> 0.0591
+[    0.0 min] inputs SAT_3: rows 786,240 (train 259,200, fit < 129,600), 11 channels, 13 commands
+[    0.0 min] inputs SAT_1: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    0.0 min] inputs SAT_2: rows 1,051,200 (train 524,160, fit < 394,560), 11 channels, 13 commands
+[    1.2 min] errors solo SAT_3 done
+[    1.6 min] errors solo SAT_1 done
+[    1.7 min] errors solo SAT_2 done
+[    2.5 min] errors solo_ft SAT_3 done
+[    3.3 min] errors solo_ft SAT_1 done
+[    3.3 min] errors solo_ft SAT_2 done
+[    3.7 min] errors fed SAT_3 done
+[    4.9 min] errors fed SAT_1 done
+[    4.9 min] errors pers SAT_3 done
+[    4.9 min] errors fed SAT_2 done
+[    6.1 min] errors pers SAT_1 done
+[    6.1 min] errors pers SAT_2 done
+[    0.0 min] detection: fed
+[    0.0 min] detection: pers
+[    0.0 min] detection: solo_ft
+[    0.0 min] detection: solo
+[    0.8 min]   pers  SAT_1 local       val 0.931 | TEST F0.5 all 0.625 anom 0.357 | recall seen 0.3333333333333333 unseen 0.0 | 1/10
+[    0.8 min]   pers  SAT_1 federated   val 0.931 | TEST F0.5 all 0.625 anom 0.357 | recall seen 0.3333333333333333 unseen 0.0 | 1/10
+[    0.8 min]   solo  SAT_1 local       val 0.930 | TEST F0.5 all 0.625 anom 0.357 | recall seen 0.3333333333333333 unseen 0.0 | 1/10
+[    0.8 min]   solo  SAT_1 federated   val 0.930 | TEST F0.5 all 0.625 anom 0.357 | recall seen 0.3333333333333333 unseen 0.0 | 1/10
+[    0.9 min]   pers  SAT_2 local       val 0.385 | TEST F0.5 all 0.241 anom 0.088 | recall seen 0.0 unseen 0.2857142857142857 | 2/10
+[    0.9 min]   pers  SAT_2 federated   val 0.385 | TEST F0.5 all 0.526 anom 0.192 | recall seen 0.0 unseen 0.14285714285714285 | 1/10
+[    0.9 min]   fed   SAT_1 local       val 0.930 | TEST F0.5 all 0.625 anom 0.357 | recall seen 0.3333333333333333 unseen 0.0 | 1/10
+[    0.9 min]   fed   SAT_1 federated   val 0.929 | TEST F0.5 all 0.666 anom 0.454 | recall seen 0.3333333333333333 unseen 0.14285714285714285 | 2/10
+[    0.9 min]   solo  SAT_2 local       val 0.384 | TEST F0.5 all 0.614 anom 0.385 | recall seen 0.0 unseen 0.2857142857142857 | 2/10
+[    0.9 min]   solo  SAT_2 federated   val 0.384 | TEST F0.5 all 0.614 anom 0.385 | recall seen 0.0 unseen 0.2857142857142857 | 2/10
+[    0.9 min]   solo_ft SAT_1 local       val 0.930 | TEST F0.5 all 0.625 anom 0.357 | recall seen 0.3333333333333333 unseen 0.0 | 1/10
+[    0.9 min]   solo_ft SAT_1 federated   val 0.923 | TEST F0.5 all 0.264 anom 0.079 | recall seen 0.6666666666666666 unseen 0.14285714285714285 | 3/10
+[    0.9 min]   pers  SAT_3 local       val 0.729 | TEST F0.5 all 0.642 anom 0.394 | recall seen 0.25 unseen 0.3333333333333333 | 3/10
+[    0.9 min]   pers  SAT_3 federated   val 0.562 | TEST F0.5 all 0.761 anom 0.556 | recall seen 0.25 unseen 0.16666666666666666 | 2/10
+[    0.9 min]   solo  SAT_3 local       val 0.773 | TEST F0.5 all 0.548 anom 0.370 | recall seen 0.25 unseen 0.5 | 4/10
+[    0.9 min]   solo  SAT_3 federated   val 0.562 | TEST F0.5 all 0.714 anom 0.357 | recall seen 0.0 unseen 0.16666666666666666 | 1/10
+[    0.9 min]   fed   SAT_2 local       val 0.793 | TEST F0.5 all 0.290 anom 0.163 | recall seen 0.3333333333333333 unseen 0.42857142857142855 | 4/10
+[    0.9 min]   fed   SAT_2 federated   val 0.584 | TEST F0.5 all 0.036 anom 0.015 | recall seen 0.3333333333333333 unseen 0.42857142857142855 | 4/10
+[    0.9 min]   solo_ft SAT_2 local       val 0.793 | TEST F0.5 all 0.172 anom 0.105 | recall seen 0.6666666666666666 unseen 0.7142857142857143 | 7/10
+[    0.9 min]   solo_ft SAT_2 federated   val 0.579 | TEST F0.5 all 0.173 anom 0.112 | recall seen 1.0 unseen 0.7142857142857143 | 8/10
+[    1.0 min]   fed   SAT_3 local       val 0.729 | TEST F0.5 all 0.776 anom 0.577 | recall seen 0.25 unseen 0.3333333333333333 | 3/10
+[    1.0 min]   fed   SAT_3 federated   val 0.729 | TEST F0.5 all 0.776 anom 0.577 | recall seen 0.25 unseen 0.3333333333333333 | 3/10
+[    1.0 min]   solo_ft SAT_3 local       val 0.773 | TEST F0.5 all 0.424 anom 0.202 | recall seen 0.25 unseen 0.3333333333333333 | 3/10
+[    1.0 min]   solo_ft SAT_3 federated   val 0.772 | TEST F0.5 all 0.545 anom 0.298 | recall seen 0.25 unseen 0.3333333333333333 | 3/10
+[  128.7 min] done

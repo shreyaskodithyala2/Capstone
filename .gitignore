@@ -1,0 +1,32 @@
+# Data (download or regenerate; see README)
+data/
+data_full/
+tgdn_model/data/
+basilisk_fleet_fl/data/
+
+# Run outputs, models and caches
+out/
+out_*/
+results/cache/
+basilisk_fleet_fl/results/**/models/
+basilisk_fleet_fl/results/**/errors/
+basilisk_fleet_fl/results/**/cache/
+basilisk_fleet_fl/viz/replays/
+*.pt
+*.npy
+*.npz
+*.pkl
+*.bin
+*.out
+*.log
+*.tar.gz
+*.zip
+
+# Python / OS / editor
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+.env

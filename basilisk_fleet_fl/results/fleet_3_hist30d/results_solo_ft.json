@@ -1,0 +1,1004 @@
+{
+ "fed_selection": {
+  "cfg": {
+   "L": 0,
+   "W": "all",
+   "close": 60,
+   "cross": 0,
+   "drift": 0,
+   "hyst": 1.0,
+   "minlen": 10,
+   "onset": 0,
+   "spans": "s15",
+   "std": 0,
+   "thr": "k1.5",
+   "tele": null,
+   "mask": 30,
+   "smask": 5,
+   "ceil": "own",
+   "latch": 240
+  },
+  "mean_val": 0.7578847808189829
+ },
+ "SAT_1": {
+  "train_families": [
+   "F2"
+  ],
+  "local": {
+   "val": 0.9304601922032524,
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 10,
+    "cross": 0,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "a120",
+    "tele": null,
+    "mask": 20,
+    "smask": 5,
+    "ceil": "own",
+    "latch": 0
+   },
+   "all": {
+    "global_alarming_precision": 0.6666666666666666,
+    "global_EW_precision": 0.9999048225658744,
+    "global_EW_recall": 0.25,
+    "global_EW_F_0.50": 0.6249702556363396,
+    "global_AFF_precision": 0.6248017228313655,
+    "global_AFF_recall": 0.2497437435028076,
+    "global_AFF_F_0.50": 0.48048577587770036,
+    "chan_channel_precision": 0.25,
+    "chan_channel_recall": 0.1597222222222222,
+    "chan_channel_F0.50": 0.22314491064491063,
+    "chan_subsystem_precision": 0.25,
+    "chan_subsystem_recall": 0.14583333333333334,
+    "chan_subsystem_F0.50": 0.2152777777777778,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 6.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.7581205534610095
+   },
+   "anomalies": {
+    "global_alarming_precision": 0.3333333333333333,
+    "global_EW_precision": 0.9999048225658744,
+    "global_EW_recall": 0.1,
+    "global_EW_F_0.50": 0.3571331444994799,
+    "global_AFF_precision": 0.55,
+    "global_AFF_recall": 0.0999442789895347,
+    "global_AFF_F_0.50": 0.28938027943951244,
+    "chan_channel_precision": 0.1,
+    "chan_channel_recall": 0.06666666666666667,
+    "chan_channel_F0.50": 0.09090909090909091,
+    "chan_subsystem_precision": 0.1,
+    "chan_subsystem_recall": 0.1,
+    "chan_subsystem_F0.50": 0.1,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 1.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.9996916678333208
+   },
+   "events": [
+    {
+     "id": "id_17",
+     "code": "C1",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_19",
+     "code": "B1",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 29.0,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_20",
+     "code": "C4",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_21",
+     "code": "C3",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_23",
+     "code": "A2",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_28",
+     "code": "C2",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_29",
+     "code": "B2",
+     "family": "F2",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_32",
+     "code": "B3",
+     "family": "F2",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_33",
+     "code": "A1",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_38",
+     "code": "A3",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    }
+   ],
+   "recall_by_family": {
+    "F1": 0.0,
+    "F2": 0.333,
+    "F3": 0.0
+   },
+   "recall_unseen_families": 0.0,
+   "recall_seen_families": 0.3333333333333333,
+   "n_anomalies": 10,
+   "n_detected": 1,
+   "family_attribution_acc": 1.0,
+   "median_delay_min": 29.0,
+   "alarm_rows_frac": 0.0025235276259866425,
+   "n_alarm_events": 9,
+   "n_false_alarm_events": 0,
+   "false_alarm_event_share": 0.0,
+   "false_alarm_time_share": 8.186927036936685e-05,
+   "false_alarms_per_30d": 0.0,
+   "median_false_alarm_min": 0.0,
+   "n_rare": 14,
+   "n_rare_detected": 5
+  },
+  "federated": {
+   "val": 0.9229258488886876,
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k1.5",
+    "tele": null,
+    "mask": 30,
+    "smask": 5,
+    "ceil": "own",
+    "latch": 240
+   },
+   "all": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.2457807830076488,
+    "global_EW_recall": 0.375,
+    "global_EW_F_0.50": 0.26397298711548617,
+    "global_AFF_precision": 0.628914828025959,
+    "global_AFF_recall": 0.4082920063438893,
+    "global_AFF_F_0.50": 0.5675762418870223,
+    "chan_channel_precision": 0.27638888888888885,
+    "chan_channel_recall": 0.19444444444444442,
+    "chan_channel_F0.50": 0.25023587523587526,
+    "chan_subsystem_precision": 0.375,
+    "chan_subsystem_recall": 0.2708333333333333,
+    "chan_subsystem_F0.50": 0.34027777777777785,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 7.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.7891293087524689
+   },
+   "anomalies": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.06877816150008279,
+    "global_EW_recall": 0.2,
+    "global_EW_F_0.50": 0.07916654049098842,
+    "global_AFF_precision": 0.5553122240165612,
+    "global_AFF_recall": 0.23405449829483463,
+    "global_AFF_F_0.50": 0.4357046290136077,
+    "chan_channel_precision": 0.2,
+    "chan_channel_recall": 0.1,
+    "chan_channel_F0.50": 0.16233766233766234,
+    "chan_subsystem_precision": 0.2,
+    "chan_subsystem_recall": 0.2,
+    "chan_subsystem_F0.50": 0.2,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 2.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.9977921580119817
+   },
+   "events": [
+    {
+     "id": "id_17",
+     "code": "C1",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_19",
+     "code": "B1",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 39.0,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_20",
+     "code": "C4",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_21",
+     "code": "C3",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_23",
+     "code": "A2",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_28",
+     "code": "C2",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_29",
+     "code": "B2",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 102.0,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_32",
+     "code": "B3",
+     "family": "F2",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_33",
+     "code": "A1",
+     "family": "F1",
+     "detected": true,
+     "delay_min": 9.5,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_38",
+     "code": "A3",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    }
+   ],
+   "recall_by_family": {
+    "F1": 0.333,
+    "F2": 0.667,
+    "F3": 0.0
+   },
+   "recall_unseen_families": 0.14285714285714285,
+   "recall_seen_families": 0.6666666666666666,
+   "n_anomalies": 10,
+   "n_detected": 3,
+   "family_attribution_acc": 0.6666666666666666,
+   "median_delay_min": 39.0,
+   "alarm_rows_frac": 0.07323922282938676,
+   "n_alarm_events": 34,
+   "n_false_alarm_events": 25,
+   "false_alarm_event_share": 0.7352941176470589,
+   "false_alarm_time_share": 0.07147967010582577,
+   "false_alarms_per_30d": 4.0983606557377055,
+   "median_false_alarm_min": 355.0,
+   "n_rare": 14,
+   "n_rare_detected": 7
+  }
+ },
+ "SAT_2": {
+  "train_families": [
+   "F1"
+  ],
+  "local": {
+   "val": 0.7926929625600359,
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 30,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k1.5",
+    "tele": null,
+    "mask": 30,
+    "smask": 5,
+    "ceil": "own",
+    "latch": 240
+   },
+   "all": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.14557832014048944,
+    "global_EW_recall": 0.6190476190476191,
+    "global_EW_F_0.50": 0.1718685350783798,
+    "global_AFF_precision": 0.6188275854948619,
+    "global_AFF_recall": 0.4430326271050346,
+    "global_AFF_F_0.50": 0.5733283482144556,
+    "chan_channel_precision": 0.47619047619047616,
+    "chan_channel_recall": 0.2687074829931973,
+    "chan_channel_F0.50": 0.37793159221730643,
+    "chan_subsystem_precision": 0.5714285714285714,
+    "chan_subsystem_recall": 0.47619047619047616,
+    "chan_subsystem_F0.50": 0.5291005291005292,
+    "adtqc_Nb_Before": 4.0,
+    "adtqc_Nb_After": 8.0,
+    "adtqc_AfterRate": 0.6666666666666666,
+    "adtqc_Total": 0.5517118841425868
+   },
+   "anomalies": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.08636002042232424,
+    "global_EW_recall": 0.7,
+    "global_EW_F_0.50": 0.10472015595404104,
+    "global_AFF_precision": 0.5916452129595774,
+    "global_AFF_recall": 0.4105575036896478,
+    "global_AFF_F_0.50": 0.5436838608724202,
+    "chan_channel_precision": 0.6,
+    "chan_channel_recall": 0.2809523809523809,
+    "chan_channel_F0.50": 0.4337662337662338,
+    "chan_subsystem_precision": 0.6,
+    "chan_subsystem_recall": 0.5,
+    "chan_subsystem_F0.50": 0.5444444444444444,
+    "adtqc_Nb_Before": 4.0,
+    "adtqc_Nb_After": 3.0,
+    "adtqc_AfterRate": 0.42857142857142855,
+    "adtqc_Total": 0.33515976102862505
+   },
+   "events": [
+    {
+     "id": "id_19",
+     "code": "B3",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_20",
+     "code": "C1",
+     "family": "F3",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_21",
+     "code": "A3",
+     "family": "F1",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_23",
+     "code": "B2",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F3"
+    },
+    {
+     "id": "id_25",
+     "code": "A1",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_27",
+     "code": "B1",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 4.0,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_28",
+     "code": "C4",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_32",
+     "code": "C2",
+     "family": "F3",
+     "detected": true,
+     "delay_min": 5.5,
+     "attributed": "F3"
+    },
+    {
+     "id": "id_35",
+     "code": "C3",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_37",
+     "code": "A2",
+     "family": "F1",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F2"
+    }
+   ],
+   "recall_by_family": {
+    "F1": 0.667,
+    "F2": 1.0,
+    "F3": 0.5
+   },
+   "recall_unseen_families": 0.7142857142857143,
+   "recall_seen_families": 0.6666666666666666,
+   "n_anomalies": 10,
+   "n_detected": 7,
+   "family_attribution_acc": 0.42857142857142855,
+   "median_delay_min": 0.0,
+   "alarm_rows_frac": 0.2821550546448087,
+   "n_alarm_events": 62,
+   "n_false_alarm_events": 52,
+   "false_alarm_event_share": 0.8387096774193549,
+   "false_alarm_time_share": 0.27198773396592124,
+   "false_alarms_per_30d": 8.524590163934427,
+   "median_false_alarm_min": 253.75,
+   "n_rare": 11,
+   "n_rare_detected": 6
+  },
+  "federated": {
+   "val": 0.578782585029212,
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k1.5",
+    "tele": null,
+    "mask": 30,
+    "smask": 5,
+    "ceil": "own",
+    "latch": 240
+   },
+   "all": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.14613661356893953,
+    "global_EW_recall": 0.6666666666666666,
+    "global_EW_F_0.50": 0.173180274871194,
+    "global_AFF_precision": 0.6098500372273201,
+    "global_AFF_recall": 0.47125341124788245,
+    "global_AFF_F_0.50": 0.5759711691690986,
+    "chan_channel_precision": 0.41933106575963713,
+    "chan_channel_recall": 0.3321995464852608,
+    "chan_channel_F0.50": 0.3578576893481803,
+    "chan_subsystem_precision": 0.5238095238095238,
+    "chan_subsystem_recall": 0.5238095238095238,
+    "chan_subsystem_F0.50": 0.5026455026455027,
+    "adtqc_Nb_Before": 4.0,
+    "adtqc_Nb_After": 8.0,
+    "adtqc_AfterRate": 0.6666666666666666,
+    "adtqc_Total": 0.5517118841425868
+   },
+   "anomalies": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.09199883662935661,
+    "global_EW_recall": 0.8,
+    "global_EW_F_0.50": 0.11178477416906168,
+    "global_AFF_precision": 0.6008530775091488,
+    "global_AFF_recall": 0.3888014877996897,
+    "global_AFF_F_0.50": 0.5417582899494632,
+    "chan_channel_precision": 0.5333333333333333,
+    "chan_channel_recall": 0.330952380952381,
+    "chan_channel_F0.50": 0.40192585192585195,
+    "chan_subsystem_precision": 0.55,
+    "chan_subsystem_recall": 0.5,
+    "chan_subsystem_F0.50": 0.4999999999999999,
+    "adtqc_Nb_Before": 4.0,
+    "adtqc_Nb_After": 3.0,
+    "adtqc_AfterRate": 0.42857142857142855,
+    "adtqc_Total": 0.33515976102862505
+   },
+   "events": [
+    {
+     "id": "id_19",
+     "code": "B3",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_20",
+     "code": "C1",
+     "family": "F3",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_21",
+     "code": "A3",
+     "family": "F1",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F1"
+    },
+    {
+     "id": "id_23",
+     "code": "B2",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F3"
+    },
+    {
+     "id": "id_25",
+     "code": "A1",
+     "family": "F1",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F3"
+    },
+    {
+     "id": "id_27",
+     "code": "B1",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_28",
+     "code": "C4",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_32",
+     "code": "C2",
+     "family": "F3",
+     "detected": true,
+     "delay_min": 5.5,
+     "attributed": "F3"
+    },
+    {
+     "id": "id_35",
+     "code": "C3",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_37",
+     "code": "A2",
+     "family": "F1",
+     "detected": true,
+     "delay_min": 0.0,
+     "attributed": "F2"
+    }
+   ],
+   "recall_by_family": {
+    "F1": 1.0,
+    "F2": 1.0,
+    "F3": 0.5
+   },
+   "recall_unseen_families": 0.7142857142857143,
+   "recall_seen_families": 1.0,
+   "n_anomalies": 10,
+   "n_detected": 8,
+   "family_attribution_acc": 0.375,
+   "median_delay_min": 0.0,
+   "alarm_rows_frac": 0.3310336976320583,
+   "n_alarm_events": 60,
+   "n_false_alarm_events": 51,
+   "false_alarm_event_share": 0.85,
+   "false_alarm_time_share": 0.3213970935670823,
+   "false_alarms_per_30d": 8.360655737704919,
+   "median_false_alarm_min": 143.0,
+   "n_rare": 11,
+   "n_rare_detected": 6
+  }
+ },
+ "SAT_3": {
+  "train_families": [
+   "F3"
+  ],
+  "local": {
+   "val": 0.7732480619352065,
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k1.5",
+    "tele": null,
+    "mask": 20,
+    "smask": 5,
+    "ceil": "own",
+    "latch": 0
+   },
+   "all": {
+    "global_alarming_precision": 0.9,
+    "global_EW_precision": 0.40840296332199644,
+    "global_EW_recall": 0.5,
+    "global_EW_F_0.50": 0.42393545592415277,
+    "global_AFF_precision": 0.7080719809826438,
+    "global_AFF_recall": 0.5121367640992012,
+    "global_AFF_F_0.50": 0.6577435767738375,
+    "chan_channel_precision": 0.4703703703703704,
+    "chan_channel_recall": 0.3888888888888889,
+    "chan_channel_F0.50": 0.44716394716394725,
+    "chan_subsystem_precision": 0.5,
+    "chan_subsystem_recall": 0.4444444444444444,
+    "chan_subsystem_F0.50": 0.48148148148148157,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 9.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.9071696112090477
+   },
+   "anomalies": {
+    "global_alarming_precision": 0.75,
+    "global_EW_precision": 0.1871846915225817,
+    "global_EW_recall": 0.3,
+    "global_EW_F_0.50": 0.20240782572051746,
+    "global_AFF_precision": 0.6110474278733802,
+    "global_AFF_recall": 0.3119738032412589,
+    "global_AFF_F_0.50": 0.5127398388916116,
+    "chan_channel_precision": 0.3,
+    "chan_channel_recall": 0.21666666666666665,
+    "chan_channel_F0.50": 0.27424242424242423,
+    "chan_subsystem_precision": 0.3,
+    "chan_subsystem_recall": 0.25,
+    "chan_subsystem_F0.50": 0.2833333333333333,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 3.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.9941952901403716
+   },
+   "events": [
+    {
+     "id": "id_14",
+     "code": "C4",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_16",
+     "code": "B1",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 3.0,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_18",
+     "code": "A2",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_22",
+     "code": "B2",
+     "family": "F2",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_23",
+     "code": "C1",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_24",
+     "code": "B3",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 4.0,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_26",
+     "code": "A1",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_27",
+     "code": "C2",
+     "family": "F3",
+     "detected": true,
+     "delay_min": 22.0,
+     "attributed": "F3"
+    },
+    {
+     "id": "id_30",
+     "code": "C3",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_31",
+     "code": "A3",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    }
+   ],
+   "recall_by_family": {
+    "F1": 0.0,
+    "F2": 0.667,
+    "F3": 0.25
+   },
+   "recall_unseen_families": 0.3333333333333333,
+   "recall_seen_families": 0.25,
+   "n_anomalies": 10,
+   "n_detected": 3,
+   "family_attribution_acc": 1.0,
+   "median_delay_min": 4.0,
+   "alarm_rows_frac": 0.004160974499089253,
+   "n_alarm_events": 23,
+   "n_false_alarm_events": 13,
+   "false_alarm_event_share": 0.5652173913043478,
+   "false_alarm_time_share": 0.0016617369116455065,
+   "false_alarms_per_30d": 2.1311475409836067,
+   "median_false_alarm_min": 9.5,
+   "n_rare": 8,
+   "n_rare_detected": 6
+  },
+  "federated": {
+   "val": 0.7719459085390488,
+   "cfg": {
+    "L": 0,
+    "W": "all",
+    "close": 60,
+    "cross": 0,
+    "drift": 0,
+    "hyst": 1.0,
+    "minlen": 10,
+    "onset": 0,
+    "spans": "s15",
+    "std": 0,
+    "thr": "k1.5",
+    "tele": null,
+    "mask": 30,
+    "smask": 5,
+    "ceil": "own",
+    "latch": 240
+   },
+   "all": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.5572642448882382,
+    "global_EW_recall": 0.5,
+    "global_EW_F_0.50": 0.5447855515930391,
+    "global_AFF_precision": 0.6904776769755206,
+    "global_AFF_recall": 0.5136335122057765,
+    "global_AFF_F_0.50": 0.645994461501691,
+    "chan_channel_precision": 0.4703703703703704,
+    "chan_channel_recall": 0.3888888888888889,
+    "chan_channel_F0.50": 0.44716394716394725,
+    "chan_subsystem_precision": 0.5,
+    "chan_subsystem_recall": 0.4444444444444444,
+    "chan_subsystem_F0.50": 0.48148148148148157,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 9.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.9073058085192672
+   },
+   "anomalies": {
+    "global_alarming_precision": 1.0,
+    "global_EW_precision": 0.29720759727372703,
+    "global_EW_recall": 0.3,
+    "global_EW_F_0.50": 0.297761911389156,
+    "global_AFF_precision": 0.5962140567417725,
+    "global_AFF_recall": 0.31334180242880605,
+    "global_AFF_F_0.50": 0.5050299507269611,
+    "chan_channel_precision": 0.3,
+    "chan_channel_recall": 0.21666666666666665,
+    "chan_channel_F0.50": 0.27424242424242423,
+    "chan_subsystem_precision": 0.3,
+    "chan_subsystem_recall": 0.25,
+    "chan_subsystem_F0.50": 0.2833333333333333,
+    "adtqc_Nb_Before": 0.0,
+    "adtqc_Nb_After": 3.0,
+    "adtqc_AfterRate": 1.0,
+    "adtqc_Total": 0.9913845687886661
+   },
+   "events": [
+    {
+     "id": "id_14",
+     "code": "C4",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_16",
+     "code": "B1",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 3.5,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_18",
+     "code": "A2",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_22",
+     "code": "B2",
+     "family": "F2",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_23",
+     "code": "C1",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_24",
+     "code": "B3",
+     "family": "F2",
+     "detected": true,
+     "delay_min": 4.0,
+     "attributed": "F2"
+    },
+    {
+     "id": "id_26",
+     "code": "A1",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_27",
+     "code": "C2",
+     "family": "F3",
+     "detected": true,
+     "delay_min": 32.0,
+     "attributed": "F3"
+    },
+    {
+     "id": "id_30",
+     "code": "C3",
+     "family": "F3",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    },
+    {
+     "id": "id_31",
+     "code": "A3",
+     "family": "F1",
+     "detected": false,
+     "delay_min": NaN,
+     "attributed": ""
+    }
+   ],
+   "recall_by_family": {
+    "F1": 0.0,
+    "F2": 0.667,
+    "F3": 0.25
+   },
+   "recall_unseen_families": 0.3333333333333333,
+   "recall_seen_families": 0.25,
+   "n_anomalies": 10,
+   "n_detected": 3,
+   "family_attribution_acc": 1.0,
+   "median_delay_min": 4.0,
+   "alarm_rows_frac": 0.012054113539769278,
+   "n_alarm_events": 16,
+   "n_false_alarm_events": 7,
+   "false_alarm_event_share": 0.4375,
+   "false_alarm_time_share": 0.009283673386480541,
+   "false_alarms_per_30d": 1.1475409836065575,
+   "median_false_alarm_min": 128.5,
+   "n_rare": 8,
+   "n_rare_detected": 6
+  }
+ }
+}
